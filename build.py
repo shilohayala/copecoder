@@ -21,8 +21,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600'
          '&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">')
-SITE_DESC = ("Shiloh Ayala, data analysis in mental healthcare. MSc Health Innovation & Data Science student at "
-             "emlyon business school, open to data analytics internships in Lyon or Paris from April 2027.")
+SITE_DESC = ("Shiloh Ayala, healthcare data analysis and project management. MSc Healthcare Innovation & Data Science student at "
+             "emlyon business school, open to data analytics and project management internships from April 2027, currently based in France.")
 
 ICON_MAIL = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect>'
@@ -178,8 +178,8 @@ def index_page(mode):
 </div>
 </div>
 <dl class="facts">
-<div><dt class="label">Seeking</dt><dd>Data analytics internship, 4+ months</dd></div>
-<div><dt class="label">Where</dt><dd>Lyon or Paris, English-speaking team</dd></div>
+<div><dt class="label">Seeking</dt><dd>Data analytics and project management internship, 4+ months</dd></div>
+<div><dt class="label">Where</dt><dd>Based in France, English (native) and French (B2)</dd></div>
 <div><dt class="label">Available</dt><dd>From 1 April 2027</dd></div>
 </dl>
 </aside>
@@ -188,11 +188,11 @@ def index_page(mode):
 <main class="home-content">
 <section id="about">
 <h2 class="section-title big">About</h2>
-<p class="bio"><span class="long">{BIO_LONG}</span><span class="short">{BIO_SHORT}</span></p>
+<div class="bio"><div class="long">{"".join(f"<p>{x}</p>" for x in BIO_LONG)}</div><p class="short">{BIO_SHORT}</p></div>
 </section>
 <section class="tiles" aria-label="Internship details">
-<div class="tile"><span class="label">Seeking</span><span>Data analytics, 4+ months</span></div>
-<div class="tile"><span class="label">Where</span><span>Lyon or Paris, in English</span></div>
+<div class="tile"><span class="label">Seeking</span><span>Data analytics and project management, 4+ months</span></div>
+<div class="tile"><span class="label">Where</span><span>Based in France, English (native) and French (B2)</span></div>
 <div class="tile"><span class="label">From</span><span>1 April 2027</span></div>
 </section>
 <section id="work">

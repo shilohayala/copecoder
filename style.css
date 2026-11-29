@@ -101,6 +101,8 @@ h1, h2, h3 { text-wrap: balance; font-weight: 500; }
 .more .arr { color: var(--accent); }
 .more:hover { text-decoration: underline; }
 .bio { margin: 16px 0 0; font-size: 19px; line-height: 1.6; max-width: 62ch; }
+.bio p { margin: 0 0 0.9em; }
+.bio p:last-child { margin-bottom: 0; }
 .tiles { display: none; }
 
 /* cards */
@@ -246,6 +248,7 @@ caption { caption-side: bottom; text-align: left; padding-top: 8px; font-family:
   .only-desk { display: none !important; }
   .long { display: none; }
   .short { display: inline; }
+  p.short { display: block; }
   .home { display: block; background: var(--bg); }
   .panel { position: static; height: auto; overflow: visible; padding: 14px 20px 28px; gap: 20px; }
   .phone-nav { display: flex; justify-content: flex-end; gap: 20px; font-size: 15px; font-weight: 600; }

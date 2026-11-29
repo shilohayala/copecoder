@@ -6,17 +6,22 @@ LINKEDIN = "https://www.linkedin.com/in/shilohayala/"
 GITHUB = "https://github.com/shilohayala"
 CV = "assets/Shiloh_Ayala_CV.pdf"
 
-TAGLINE_LONG = "Data analysis in mental healthcare · MSc Health Innovation &amp; Data Science · emlyon business school"
-TAGLINE_SHORT = "Data analysis in mental healthcare · MSc, emlyon"
+TAGLINE_LONG = "Healthcare data and project management · MSc Healthcare Innovation &amp; Data Science · emlyon business school"
+TAGLINE_SHORT = "Healthcare data and project management · MSc, emlyon"
 
-BIO_LONG = ("I’m learning to use data to improve mental health access and outcomes. My Psychology studies, with a focus on "
-            "systems science, and my experience in evidence-based complementary care showed me how infrastructure, cost, "
-            "stigma, and fragmented care networks keep people from the care they need. I’m now building my data analytics "
-            "skills to help design mental health programs and interventions that address disparities in care, and I’d love "
-            "to connect with anyone working toward systemic, patient-centered change in mental healthcare.")
-BIO_SHORT = ("I’m learning to use data to improve mental health access and outcomes. My Psychology studies, focused on systems "
-             "science, and my work in complementary care showed me how cost, stigma and fragmented care keep people from help, "
-             "and I’m building my analytics skills to change that.")
+BIO_LONG = [
+    ("I use data to improve healthcare access and outcomes, with a specialty in mental health ecosystems. Informed by "
+     "Donella Meadows’s work in systems science, I look for high-leverage points along patient journeys and conversion "
+     "funnels in health innovation."),
+    ("My Psychology studies and experience in complementary care and consumer health showed me how infrastructure, cost, "
+     "stigma, and fragmented care keep people from the help they need. I’m now building data analytics and project "
+     "management skills at emlyon business school to help design healthcare programs and interventions that address "
+     "care gaps. I’d love to connect with anyone working toward systemic, patient-centered change in healthcare."),
+]
+BIO_SHORT = ("I use data to improve healthcare access and outcomes, with a specialty in mental health ecosystems, looking for "
+             "high-leverage points along patient journeys and conversion funnels. My Psychology studies and work in "
+             "complementary care and consumer health showed me how cost, stigma and fragmented care keep people from help, "
+             "and I’m building data analytics and project management skills at emlyon business school to change that.")
 
 def li(name, url):
     return f'<a href="{url}">{name}</a>'
