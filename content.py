@@ -9,21 +9,15 @@ CV = "assets/Shiloh_Ayala_CV.pdf"
 TAGLINE_LONG = "Healthcare data and project management · MSc Healthcare Innovation &amp; Data Science · emlyon business school"
 TAGLINE_SHORT = "Healthcare data and project management · MSc, emlyon"
 
-BIO_LONG = [
+BIO = [
     ("I use data to improve healthcare access and outcomes, with a specialty in mental health ecosystems. Informed by "
      "Donella Meadows’s work in systems science, I look for high-leverage points to improve patient journeys "
      "and conversion funnels in health innovation."),
     ("My Psychology studies and experience in complementary care and consumer health showed me how infrastructure, cost, "
      "stigma, and fragmented care keep people from the help they need. I’m now building data analytics and project "
-     "management skills at emlyon business school to help design healthcare programs and interventions that address "
-     "care gaps. I’d love to connect with anyone working toward systemic, patient-centered change in healthcare."),
+     "management skills at emlyon business school to support health innovation projects and "
+     "interventions that address care gaps. I’d love to connect with anyone working toward systemic, patient-centered change in healthcare."),
 ]
-BIO_SHORT = ("I use data to improve healthcare access and outcomes, with a specialty in mental health ecosystems. I look for "
-             "high-leverage points to improve patient journeys and conversion funnels in health innovation. My Psychology "
-             "studies and work in complementary care and consumer health showed me how cost, stigma and fragmented care keep "
-             "people from help, and I’m building data analytics and project management skills at emlyon business school to "
-             "change that.")
-
 def li(name, url):
     return f'<a href="{url}">{name}</a>'
 

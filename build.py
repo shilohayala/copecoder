@@ -188,7 +188,7 @@ def index_page(mode):
 <main class="home-content">
 <section id="about">
 <h2 class="section-title big">About</h2>
-<div class="bio"><div class="long">{"".join(f"<p>{x}</p>" for x in BIO_LONG)}</div><p class="short">{BIO_SHORT}</p></div>
+<div class="bio">{"".join(f"<p>{x}</p>" for x in BIO)}</div>
 </section>
 <section class="tiles" aria-label="Internship details">
 <div class="tile"><span class="label">Seeking</span><span>Data analytics and project management, 4+ months</span></div>

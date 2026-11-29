@@ -248,7 +248,6 @@ caption { caption-side: bottom; text-align: left; padding-top: 8px; font-family:
   .only-desk { display: none !important; }
   .long { display: none; }
   .short { display: inline; }
-  p.short { display: block; }
   .home { display: block; background: var(--bg); }
   .panel { position: static; height: auto; overflow: visible; padding: 14px 20px 28px; gap: 20px; }
   .phone-nav { display: flex; justify-content: flex-end; gap: 20px; font-size: 15px; font-weight: 600; }
