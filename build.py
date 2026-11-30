@@ -131,15 +131,15 @@ def video(key, mode):
 </a>"""
 
 
-def sources_block(items, numbered):
+def sources_block(items, numbered, heading="Sources"):
     if not items:
         return ""
     if numbered:
         lis = "".join(f'<li id="ref-{i}">{s} <a class="back" href="#cite-{i}" aria-label="Back to text">↩</a></li>'
                       for i, s in enumerate(items, 1))
-        return f'<section class="sources"><h2>Sources</h2><ol>{lis}</ol></section>'
+        return f'<section class="sources"><h2>{heading}</h2><ol>{lis}</ol></section>'
     lis = "".join(f"<li>{s}</li>" for s in items)
-    return f'<section class="sources"><h2>Sources</h2><ul>{lis}</ul></section>'
+    return f'<section class="sources"><h2>{heading}</h2><ul>{lis}</ul></section>'
 
 
 def related_block(rel):
@@ -301,7 +301,7 @@ def post_page(p, mode):
 {fill_videos(p['body'], mode)}
 </article>
 {related_block(p.get('related'))}
-{sources_block(p['sources'], numbered=False)}
+{sources_block(p['sources'], numbered=p.get('sources_numbered', False), heading=p.get('sources_heading', 'Sources'))}
 </main>
 <div class="inner-footer">{footer(up)}</div>"""
     return page(mode, 1, f"{strip_tags(p['title'])} · Shiloh Ayala", strip_tags(p["teaser"]), body,
